@@ -1,0 +1,3 @@
+Ablation Model (Physics Only) R2: 0.9417
+Ablation Model MAE: 0.0569 kWh
+Conclusion: Model is a Chemist (High accuracy without time features).

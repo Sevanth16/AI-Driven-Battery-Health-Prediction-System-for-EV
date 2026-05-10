@@ -1,0 +1,16 @@
+TABLE I: EDGE DEPLOYMENT FEASIBILITY
+============================================================
+Metric                    | Value           | Note           
+--------------------------+-----------------+----------------
+Model Memory Footprint    | ~115.92 KB      | Decision Nodes
+Inference Latency         | 0.6616 ms       | x86 Proxy
+Target Hardware           | ARM Cortex M4 (256KB RAM) | 256KB RAM
+============================================================
+
+TABLE II: PHYSICOCHEMICAL VALIDATION (ABLATION STUDY)
+============================================================
+Model Configuration       | R-Squared       | Interpretation 
+--------------------------+-----------------+----------------
+Full Model (Temporal)     | 0.96            | High Precision
+Physics-Only (Ablated)    | 0.9417          | Validates Chemist
+============================================================

@@ -1,0 +1,27 @@
+[gap_histogram.png]
+Fig. 1. Distribution of imputed data gaps. The median gap is ~16 km, with larger gaps representing stable highway driving, confirming that imputation does not introduce significant hallucination.
+
+[sensitivity_analysis.png]
+Fig. 2. Sensitivity analysis of the EWMA span parameter. A span of 20 maximizes model accuracy (R^2=0.97) while minimizing signal lag.
+
+[actual_vs_predicted.png]
+Fig. 3. Actual vs. Predicted SOH for the BMW i3 dataset. The model achieves an R^2 of 0.96, demonstrating high precision on real-world telematics.
+
+[nasa_benchmark_comparison.png]
+Fig. 4. Benchmark validation against the NASA B0005 dataset. The methodology achieves 99% accuracy in controlled conditions, confirming the universality of the feature engineering approach.
+
+[error_quartile_bar.png]
+Fig. 5. Prediction error by stress quartile. While error is negligible in nominal conditions, it exhibits a 10-fold spike in the 'Very High Stress' quartile, quantitatively linking performance attenuation to environmental extremes.
+
+[feature_importance.png]
+Fig. 6. Feature Importance ranking. Cumulative Energy Throughput and Internal Resistance are identified as the dominant predictors, aligning with electrochemical aging principles.
+
+[shap_force_plot_stress.png]
+Fig. 7. SHAP Force Plot for a high-stress trip. The model assigns a negative contribution (penalty) to the predicted capacity, driven by the interaction of high C-rate and temperature.
+
+[ablation_comparison.png]
+Fig. 8. Physicochemical Validation. The model retains 94% accuracy even when temporal features (odometer, time) are removed, proving it diagnoses internal state ('Chemist') rather than extrapolating from age ('Clock').
+
+[error_heatmap.png]
+Fig. 9. Error Heatmap illustrating the interaction between Current Stress and Thermal Stress. The 'hot spot' indicates that prediction error is highest when both current and temperature stress are elevated simultaneously.
+

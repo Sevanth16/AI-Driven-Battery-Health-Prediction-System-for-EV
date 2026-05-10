@@ -1,0 +1,3 @@
+Avg Inference Time (Laptop): 0.6520 ms
+Estimated Ops per Prediction: 600
+Feasibility: < 1ms on Laptop implies < 10-20ms on MCU (Feasible for 100ms loop)

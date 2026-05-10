@@ -1,0 +1,3 @@
+Estimated Binary Size: ~115.92 KB
+Total Decision Nodes: 2374
+Target Hardware: ARM Cortex M4 (256KB RAM) -> FEASIBLE
